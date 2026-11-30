@@ -23,3 +23,7 @@ https://drive.google.com/file/d/1iu3GUGU4u0tQrJVpLFywDQW6qGfYDB_S/view?usp=shari
 [![7](Graphics/ОпытработыВСВозраст.png)](https://github.io)
 
 [![8](Graphics/РаспределениеКандидатовВозраст.PNG)](https://github.io)
+
+[![9](Graphics/РаспределениепоОпытуРаботы.PNG)](https://github.io)
+
+[![10](Graphics/Тепловаякартазпповозрасту.PNG)](https://github.io)
