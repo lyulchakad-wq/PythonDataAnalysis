@@ -6,5 +6,5 @@ Python data analysis PJ
 
 [![Распределение кандидатов по возрасту](Graphics/РаспределениеКандидатовВозраст.PNG)](https://github.io)
 
-[![Зарплата Город](Graphics/ЗПГород.PNG)](https://github.io)
+[![Зарплата Город](Graphics/ЗПГород.png)](https://github.io)
 
